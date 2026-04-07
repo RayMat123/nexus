@@ -1,36 +1,59 @@
-Company Knowledge Base – Internal FAQ and Guides
+== General Company Information ==
+TechNova Solutions specializes in providing AI-powered tools and automation solutions for small businesses. The company operates from 9:00 AM to 6:00 PM, Monday to Friday. Employees are expected to embody the company values of integrity, innovation, and teamwork. All company-wide announcements are posted in the Slack channel #announcements and sent via email. Headquarters are located at 456 Innovation Drive, Tech City, and employees traveling for business must submit requests at least two weeks in advance. Quarterly events and team-building activities are organized to foster collaboration and culture.
 
-1. General Company Information
-Our company, TechNova Solutions, specializes in providing AI-powered tools and automation solutions for small businesses. The office operates Monday to Friday, 9:00 AM to 6:00 PM. Employees are expected to adhere to our core values: integrity, innovation, and teamwork. For any company-wide announcements, please check the internal Slack channel #announcements or your email for updates.
+== Onboarding Guide ==
+New employees must complete a comprehensive onboarding process within their first week. This begins with orientation sessions and IT setup, followed by introductions to team members, projects, and company tools such as Jira, Confluence, and GitHub. Training sessions cover company policies, internal systems, and standard operating procedures. Each employee is assigned a mentor to guide them during the first month, helping with questions about processes, tools, and expectations. New hires meet with HR to review benefits, complete necessary paperwork, and discuss performance expectations. By the end of the first week, employees meet with their mentor and manager to review progress and clarify next steps.
 
-2. Onboarding Guide
-New employees must complete the onboarding checklist within the first week. This includes setting up company email, logging into internal systems such as Jira, Confluence, and GitHub, and attending the orientation session with HR. Each employee is assigned a mentor for their first month to help navigate company processes and tools. It is recommended to review the company handbook thoroughly to understand the culture and standard procedures.
+== HR Policies ==
+Employees are entitled to twenty paid vacation days annually, requiring manager approval prior to leave. Sick leave must be reported via email to HR, and work-from-home requests require prior approval. Employees are expected to log work hours accurately in the internal time tracking system. Workplace grievances are handled confidentially by HR, who will investigate and resolve issues within ten business days. Harassment or discrimination is strictly prohibited. Performance reviews are conducted semi-annually and are based on project outcomes, teamwork, and key performance indicators. Feedback is recorded in the HR system and shared with the employee.
 
-3. HR Policies
-Employees are entitled to 20 paid vacation days per year, with approval required from their direct manager. Sick leaves are granted as needed with notification via email to HR. Work from home is allowed with prior approval, and employees must log working hours accurately in the internal time tracking system. Any workplace grievances should be reported confidentially to HR, who will investigate and resolve issues promptly. Harassment or discrimination of any kind is strictly prohibited.
+== Standard Operating Procedures ==
+All project-related work follows the Agile workflow. Tasks are logged in Jira with clear descriptions, deadlines, and assigned team members. Daily stand-up meetings provide updates on progress. Code reviews are mandatory before merging changes into the main branch, and all project documentation is maintained in Confluence. Customer support tickets must be addressed within twenty-four hours, and unresolved issues are escalated according to defined procedures. Follow-ups ensure problems are fully resolved. IT procedures include using company-issued devices, enabling multi-factor authentication, and reporting security incidents immediately. Weekly backups and version control practices are enforced to prevent data loss.
 
-4. Standard Operating Procedures (SOPs)
-All project-related work should follow the Agile workflow. Tasks must be logged in Jira with proper descriptions, deadlines, and assigned team members. Code reviews are mandatory before merging any pull request into the main branch. All documentation must be kept updated in Confluence. Regular team meetings are held weekly, and sprint retrospectives are conducted bi-weekly to identify improvements. For customer support tickets, responses must be provided within 24 hours, and escalation should follow the hierarchy defined in the support SOP.
+== IT and Security Guidelines ==
+Employees must create strong passwords and update them every ninety days. Multi-factor authentication is mandatory for all systems. Sensitive information cannot be shared externally without management approval. Security breaches or suspicious activity must be reported immediately. Employees are instructed to encrypt sensitive files before sharing, avoid using public Wi-Fi for work tasks, and lock computers when unattended. IT monitors all systems for compliance and employees are required to follow these guidelines to maintain security.
 
-5. IT & Security Guidelines
-All employees must use company-issued devices and strong passwords. Multi-factor authentication is required for all internal systems. External sharing of sensitive information is prohibited unless approved by management. Employees should immediately report any security breaches or suspicious activity to the IT department. Regular backups and version control practices must be followed to prevent data loss.
+== Frequently Asked Questions ==
+Employees can request time off through the HR portal, with approvals communicated via email. Internal documentation is accessible on Confluence using company credentials. IT support can be contacted via helpdesk tickets or email, with expected response times of two hours during workdays. Performance reviews are conducted semi-annually by managers, focusing on KPIs, project results, and teamwork contributions. Remote work is allowed with manager approval, provided employees remain available online during core hours. Templates for reports and internal documents are available in the shared drive under “Templates & Forms.”
 
-6. Frequently Asked Questions (FAQs)
-Q: How do I request time off?
-A: Submit your request through the HR portal and wait for manager approval. Notifications will be sent via email once approved.
+== HR Case Examples ==
+In cases of harassment, HR investigates confidentially and schedules meetings with involved parties, documenting findings and corrective actions. Vacation disputes are mediated by HR to balance project deadlines with employee requests. Sick leave during critical project phases requires coordination between HR and managers to provide temporary coverage and ensure smooth workflow. All HR cases are documented to maintain compliance and fairness.
 
-Q: How do I access internal documentation?
-A: All internal documentation is stored on Confluence. Use your company login credentials to access relevant pages and resources.
+== Departmental SOPs ==
+The Sales Department logs all client interactions in the CRM and follows up on leads within forty-eight hours, with monthly reports submitted to management. Marketing schedules social media content weekly and reviews campaign performance monthly, adhering to brand guidelines. Engineering follows rigorous code review and testing procedures, maintaining documentation for all API endpoints and functions. Weekly stand-ups track sprint progress and ensure team alignment. Customer support maintains timely responses to queries, updates the knowledge base regularly, and escalates unresolved tickets according to policy.
 
-Q: Who do I contact for IT support?
-A: Submit a ticket via the internal IT helpdesk or email it-support@technova.com
-. Response time is generally within 2 hours during working hours.
+== Compliance and Legal Guidelines ==
+All employees must comply with company policies and local labor laws. Confidentiality agreements are signed upon employment. Intellectual property created during work hours is owned by the company. Non-disclosure agreements are enforced for all sensitive client data, and violations may result in disciplinary action.
 
-Q: How are performance reviews conducted?
-A: Reviews are conducted semi-annually by your manager. Feedback will be given based on key performance indicators, project outcomes, and teamwork contributions.
+== Training and Development ==
+Employees are encouraged to pursue online courses relevant to their roles, with an annual training budget allocated for each. Workshops and webinars are offered quarterly to enhance skills and promote professional growth. Employees are expected to participate actively and apply knowledge gained to their work responsibilities.
 
-Q: Can I work remotely?
-A: Yes, with prior approval from your manager. Ensure you are available online during core working hours and update your status in Slack.
+== Internal Communication Guidelines ==
+Slack is used for instant messaging and quick updates, while email serves formal communication purposes. Weekly team meetings are mandatory, and all major decisions must be documented in Confluence. Employees are encouraged to communicate clearly, respond promptly, and escalate issues when necessary.
 
-Q: Where can I find templates for reports and documents?
-A: All templates are available in the company shared drive under the folder “Templates & Forms.”
+== Remote Work Guidelines ==
+Core hours for remote work are 10:00 AM to 4:00 PM. VPN access is required to connect to internal systems securely. Daily check-ins via Slack keep teams coordinated, and weekly reports are submitted to managers. Employees are responsible for maintaining productivity and communication standards while working remotely.
+
+== Equipment and Office Resources ==
+Laptops and monitors are provided by the company, with accessories available upon request. Office supplies are tracked through the inventory system. Employees are responsible for the proper use and maintenance of company equipment. Requests for additional resources should be submitted to the office manager.
+
+== Travel and Expense Policy ==
+Travel requests must be submitted at least two weeks in advance. Receipts must be retained for reimbursement. Finance reviews all travel expenses monthly, and mileage reimbursements follow government rates. Employees should use the most economical options for transportation and lodging while on company business.
+
+== Employee Recognition ==
+Employee achievements are recognized through monthly “Employee of the Month” awards, spot bonuses for exceptional performance, and announcements in the Slack channel #employee-recognition. Recognition encourages motivation, engagement, and alignment with company values.
+
+== Health and Safety ==
+The office complies with OSHA guidelines, with emergency evacuation plans posted on every floor. First aid kits are available at designated locations. Employees must report unsafe conditions immediately. Regular safety drills are conducted to ensure preparedness.
+
+== IT Troubleshooting Guide ==
+Minor issues can often be resolved by restarting devices, clearing browser caches, or checking network connections. Persistent issues should be reported to IT support. Employees are encouraged to document problems and solutions to facilitate future troubleshooting.
+
+== Knowledge Base Maintenance ==
+The knowledge base is updated quarterly. Department heads submit updates to HR for review. Version history is tracked in Confluence, and feedback from employees is encouraged to maintain accuracy and relevance.
+
+== Data Retention Policy ==
+Internal documentation is retained for seven years. Emails are archived automatically. Client data is stored securely according to contractual agreements. Sensitive data is encrypted at rest, and access is restricted to authorized personnel.
+
+== Exit Process ==
+Employees submitting resignation must notify HR in writing and complete an exit interview. Company equipment must be returned, and access to internal systems is revoked on the last working day. HR documents the process to ensure compliance and closure of all accounts and responsibilities.
