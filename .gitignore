@@ -1,0 +1,62 @@
+# ==========================================
+# Sensitive Information / Secrets
+# ==========================================
+.env
+.env.*
+!.env.example  # Ensures your example file STILL gets pushed
+*.pem
+*.key
+
+# ==========================================
+# Backend (Python, FastAPI, ChromaDB)
+# ==========================================
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Compiled Python files and cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# ChromaDB / Local Database Storage
+# (Prevents pushing heavy vector database embeddings)
+chroma_db/
+*.sqlite3
+*.db
+
+# Optional: Ignore your raw knowledge documents if they are private
+# backend/data/*.txt
+# !backend/data/sample.txt  # (Uncomment if you want to keep a dummy file for the repo)
+
+# ==========================================
+# Frontend (Node.js, Vite, React)
+# ==========================================
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Vite Build Outputs
+dist/
+dist-ssr/
+build/
+
+# Node Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==========================================
+# OS Generated Files
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
