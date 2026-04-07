@@ -1,0 +1,36 @@
+Company Knowledge Base – Internal FAQ and Guides
+
+1. General Company Information
+Our company, TechNova Solutions, specializes in providing AI-powered tools and automation solutions for small businesses. The office operates Monday to Friday, 9:00 AM to 6:00 PM. Employees are expected to adhere to our core values: integrity, innovation, and teamwork. For any company-wide announcements, please check the internal Slack channel #announcements or your email for updates.
+
+2. Onboarding Guide
+New employees must complete the onboarding checklist within the first week. This includes setting up company email, logging into internal systems such as Jira, Confluence, and GitHub, and attending the orientation session with HR. Each employee is assigned a mentor for their first month to help navigate company processes and tools. It is recommended to review the company handbook thoroughly to understand the culture and standard procedures.
+
+3. HR Policies
+Employees are entitled to 20 paid vacation days per year, with approval required from their direct manager. Sick leaves are granted as needed with notification via email to HR. Work from home is allowed with prior approval, and employees must log working hours accurately in the internal time tracking system. Any workplace grievances should be reported confidentially to HR, who will investigate and resolve issues promptly. Harassment or discrimination of any kind is strictly prohibited.
+
+4. Standard Operating Procedures (SOPs)
+All project-related work should follow the Agile workflow. Tasks must be logged in Jira with proper descriptions, deadlines, and assigned team members. Code reviews are mandatory before merging any pull request into the main branch. All documentation must be kept updated in Confluence. Regular team meetings are held weekly, and sprint retrospectives are conducted bi-weekly to identify improvements. For customer support tickets, responses must be provided within 24 hours, and escalation should follow the hierarchy defined in the support SOP.
+
+5. IT & Security Guidelines
+All employees must use company-issued devices and strong passwords. Multi-factor authentication is required for all internal systems. External sharing of sensitive information is prohibited unless approved by management. Employees should immediately report any security breaches or suspicious activity to the IT department. Regular backups and version control practices must be followed to prevent data loss.
+
+6. Frequently Asked Questions (FAQs)
+Q: How do I request time off?
+A: Submit your request through the HR portal and wait for manager approval. Notifications will be sent via email once approved.
+
+Q: How do I access internal documentation?
+A: All internal documentation is stored on Confluence. Use your company login credentials to access relevant pages and resources.
+
+Q: Who do I contact for IT support?
+A: Submit a ticket via the internal IT helpdesk or email it-support@technova.com
+. Response time is generally within 2 hours during working hours.
+
+Q: How are performance reviews conducted?
+A: Reviews are conducted semi-annually by your manager. Feedback will be given based on key performance indicators, project outcomes, and teamwork contributions.
+
+Q: Can I work remotely?
+A: Yes, with prior approval from your manager. Ensure you are available online during core working hours and update your status in Slack.
+
+Q: Where can I find templates for reports and documents?
+A: All templates are available in the company shared drive under the folder “Templates & Forms.”
